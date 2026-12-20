@@ -134,7 +134,69 @@
       .c2 { animation: cap2 8s linear infinite; }
       .c3 { animation: cap3 8s linear infinite; }
       .c4 { animation: cap4 8s linear infinite; }
+
+      /* Sequential Typing Animation (12s loop) for Left Hero Area */
+      @keyframes typeTitle {
+        0% { transform: scaleX(0); }
+        10%, 94% { transform: scaleX(1); }
+        98%, 100% { transform: scaleX(0); }
+      }
+      @keyframes typeSub {
+        0%, 10% { transform: scaleX(0); }
+        24%, 94% { transform: scaleX(1); }
+        98%, 100% { transform: scaleX(0); }
+      }
+      @keyframes typeLine1 {
+        0%, 24% { transform: scaleX(0); }
+        36%, 94% { transform: scaleX(1); }
+        98%, 100% { transform: scaleX(0); }
+      }
+      @keyframes typeLine2 {
+        0%, 36% { transform: scaleX(0); }
+        48%, 94% { transform: scaleX(1); }
+        98%, 100% { transform: scaleX(0); }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes titleCaret {
+        0% { transform: translateX(0px); opacity: 1; }
+        10% { transform: translateX(335px); opacity: 1; }
+        11%, 100% { transform: translateX(335px); opacity: 0; }
+      }
+      @keyframes endCaret {
+        0%, 47% { opacity: 0; }
+        48%, 94% { opacity: 1; }
+        96%, 100% { opacity: 0; }
+      }
+
+      .clip-rect {
+        transform-box: fill-box;
+        transform-origin: left center;
+      }
+      .t-title { animation: typeTitle 12s steps(10, end) infinite; }
+      .t-sub   { animation: typeSub 12s steps(36, end) infinite; }
+      .t-l1    { animation: typeLine1 12s steps(44, end) infinite; }
+      .t-l2    { animation: typeLine2 12s steps(44, end) infinite; }
+      .caret-title { animation: titleCaret 12s steps(10, end) infinite; }
+      .caret-end   { animation: endCaret 12s linear infinite; }
+      .caret-blink { animation: cursorBlink 0.9s step-end infinite; }
     </style>
+
+    <!-- Typing Clip Paths -->
+    <clipPath id="clipTitle">
+      <rect x="38" y="68" width="350" height="50" class="clip-rect t-title"/>
+    </clipPath>
+    <clipPath id="clipSub">
+      <rect x="40" y="116" width="435" height="24" class="clip-rect t-sub"/>
+    </clipPath>
+    <clipPath id="clipLine1">
+      <rect x="40" y="148" width="445" height="22" class="clip-rect t-l1"/>
+    </clipPath>
+    <clipPath id="clipLine2">
+      <rect x="40" y="168" width="445" height="22" class="clip-rect t-l2"/>
+    </clipPath>
   </defs>
 
   <!-- Base Matte Obsidian Card -->
@@ -164,15 +226,27 @@
     <circle cx="52" cy="47" r="4" fill="#3fb950" class="status-dot"/>
     <text x="64" y="51" fill="#c9d1d9" font-size="10.5" font-weight="600" letter-spacing="1.2" class="font-mono">NETWORK &amp; AI ENGINEERING</text>
 
-    <!-- Main Name -->
-    <text x="38" y="108" fill="#f3f4f6" font-size="44" font-weight="800" letter-spacing="2.5" class="font-sans">FAMSENBERG</text>
+    <!-- Main Name (Typing) -->
+    <g clip-path="url(#clipTitle)">
+      <text x="38" y="108" fill="#f3f4f6" font-size="44" font-weight="800" letter-spacing="2.5" class="font-sans">FAMSENBERG</text>
+    </g>
+    <rect x="40" y="74" width="3" height="36" fill="#d4af37" class="caret-title"/>
 
-    <!-- Sub-identity -->
-    <text x="40" y="132" fill="#d4af37" font-size="12.5" font-weight="600" letter-spacing="1.6" class="font-mono">DFRICK05 // MUHAMAD DHAFFA ARDISA PRATAMA</text>
+    <!-- Sub-identity (Typing) -->
+    <g clip-path="url(#clipSub)">
+      <text x="40" y="132" fill="#d4af37" font-size="12.5" font-weight="600" letter-spacing="1.6" class="font-mono">DFRICK05 // MUHAMAD DHAFFA ARDISA PRATAMA</text>
+    </g>
 
-    <!-- Editorial Tagline -->
-    <text x="40" y="164" fill="#9ca3af" font-size="13.5" font-weight="400" class="font-sans">Designing resilient network topologies, intelligent AI workflows,</text>
-    <text x="40" y="183" fill="#9ca3af" font-size="13.5" font-weight="400" class="font-sans">and clean full-stack systems. Sacrificing complexity for clarity.</text>
+    <!-- Editorial Tagline (Sequential Typing) -->
+    <g clip-path="url(#clipLine1)">
+      <text x="40" y="164" fill="#9ca3af" font-size="13.5" font-weight="400" class="font-sans">Designing resilient network topologies, intelligent AI workflows,</text>
+    </g>
+    <g clip-path="url(#clipLine2)">
+      <text x="40" y="183" fill="#9ca3af" font-size="13.5" font-weight="400" class="font-sans">and clean full-stack systems. Sacrificing complexity for clarity.</text>
+    </g>
+    <g class="caret-end">
+      <rect x="430" y="172" width="6" height="13" fill="#d4af37" class="caret-blink"/>
+    </g>
 
     <!-- Matte Tag Pills -->
     <g transform="translate(38, 232)">
