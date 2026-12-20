@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" aria-label="Floating Animated Tech Stack: Network, Python, Java, JS, HTML, CSS, AI, C">
+  <defs>
+    <linearGradient id="constBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0f12"/>
+      <stop offset="100%" stop-color="#12151b"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#262c38"/>
+    </pattern>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+      /* Smooth multi-axis floating / flying animations */
+      @keyframes flyA {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(4px, -9px); }
+      }
+      @keyframes flyB {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-5px, 8px); }
+      }
+      @keyframes flyC {
+        0%, 100% { transform: translate(0px, 0px); }
+        33% { transform: translate(5px, -6px); }
+        66% { transform: translate(-4px, 5px); }
+      }
+      @keyframes flyD {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(0px, -11px); }
+      }
+
+      @keyframes linkDash {
+        to { stroke-dashoffset: -48; }
+      }
+
+      @keyframes signalWave {
+        0%, 100% { opacity: 0.35; transform: scale(1); }
+        50% { opacity: 0.9; transform: scale(1.06); }
+      }
+
+      .f1 { animation: flyA 4.6s ease-in-out infinite; }
+      .f2 { animation: flyB 5.2s ease-in-out infinite 0.4s; }
+      .f3 { animation: flyC 5.8s ease-in-out infinite 0.8s; }
+      .f4 { animation: flyD 4.4s ease-in-out infinite 1.1s; }
+      .f5 { animation: flyB 5.0s ease-in-out infinite 0.2s; }
+      .f6 { animation: flyA 5.4s ease-in-out infinite 0.9s; }
+      .f7 { animation: flyC 4.8s ease-in-out infinite 1.4s; }
+      .f8 { animation: flyD 5.6s ease-in-out infinite 0.6s; }
+
+      .const-link {
+        stroke-dasharray: 4 6;
+        animation: linkDash 4s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Matte Frame -->
+  <rect x="1" y="1" width="858" height="268" rx="14" fill="url(#constBg)" stroke="#242933" stroke-width="1.2"/>
+  <rect x="2" y="2" width="856" height="266" rx="13" fill="url(#dotGrid)" opacity="0.65"/>
+
+  <!-- Header -->
+  <text x="34" y="34" fill="#f3f4f6" font-size="13.5" font-weight="700" letter-spacing="1.4" class="font-mono">ACTIVE TECH CONSTELLATION</text>
+  <text x="275" y="34" fill="#6b7280" font-size="11.5" class="font-mono">// NETWORK · AI · CORE STACK</text>
+  <line x1="34" y1="48" x2="826" y2="48" stroke="#1e232d" stroke-width="1"/>
+
+  <!-- Subtle Constellation Fiber Connections -->
+  <g opacity="0.38">
+    <line x1="120" y1="108" x2="275" y2="96" stroke="#d4af37" stroke-width="1" class="const-link"/>
+    <line x1="275" y1="96" x2="430" y2="112" stroke="#3fb950" stroke-width="1" class="const-link"/>
+    <line x1="430" y1="112" x2="585" y2="96" stroke="#d4af37" stroke-width="1" class="const-link"/>
+    <line x1="585" y1="96" x2="740" y2="108" stroke="#8b949e" stroke-width="1" class="const-link"/>
+
+    <line x1="120" y1="108" x2="195" y2="198" stroke="#3fb950" stroke-width="1" class="const-link"/>
+    <line x1="275" y1="96" x2="355" y2="194" stroke="#8b949e" stroke-width="1" class="const-link"/>
+    <line x1="430" y1="112" x2="510" y2="198" stroke="#d4af37" stroke-width="1" class="const-link"/>
+    <line x1="585" y1="96" x2="668" y2="194" stroke="#3fb950" stroke-width="1" class="const-link"/>
+    <line x1="195" y1="198" x2="355" y2="194" stroke="#d4af37" stroke-width="1" class="const-link"/>
+    <line x1="355" y1="194" x2="510" y2="198" stroke="#8b949e" stroke-width="1" class="const-link"/>
+    <line x1="510" y1="198" x2="668" y2="194" stroke="#d4af37" stroke-width="1" class="const-link"/>
+  </g>
+
+  <!-- ROW 1: 5 Floating Tech Nodes -->
+  <!-- 1. NETWORK / CISCO (120, 108) -->
+  <g transform="translate(65, 72)">
+    <g class="f1">
+      <rect x="0" y="0" width="112" height="68" rx="10" fill="#141820" stroke="#d4af37" stroke-width="1.2"/>
+      <!-- Network Router/Node Icon -->
+      <circle cx="30" cy="34" r="13" fill="#1b202b" stroke="#d4af37" stroke-width="1.2"/>
+      <circle cx="30" cy="28" r="2.2" fill="#d4af37"/>
+      <circle cx="24" cy="38" r="2.2" fill="#3fb950"/>
+      <circle cx="36" cy="38" r="2.2" fill="#3fb950"/>
+      <line x1="30" y1="28" x2="24" y2="38" stroke="#d4af37" stroke-width="1.1"/>
+      <line x1="30" y1="28" x2="36" y2="38" stroke="#d4af37" stroke-width="1.1"/>
+      <line x1="24" y1="38" x2="36" y2="38" stroke="#8b949e" stroke-width="1.1"/>
+      <text x="52" y="31" fill="#f3f4f6" font-size="11.5" font-weight="700" class="font-sans">NetEng</text>
+      <text x="52" y="45" fill="#d4af37" font-size="9" font-weight="600" class="font-mono">CISCO·OSPF</text>
+    </g>
+  </g>
+
+  <!-- 2. PYTHON (275, 96) -->
+  <g transform="translate(220, 62)">
+    <g class="f2">
+      <rect x="0" y="0" width="112" height="68" rx="10" fill="#141820" stroke="#3fb950" stroke-width="1.2"/>
+      <!-- Python Emblem -->
+      <g transform="translate(30, 34)">
+        <path d="M-2,-11 C-7,-11 -7,-7 -7,-4 H1 V-2 H-8 C-11,-2 -11,3 -11,5 C-11,8 -9,10 -6,10 H-3 V6 C-3,3 -1,1 2,1 H7 C9,1 10,-1 10,-3 V-7 C10,-10 6,-11 -2,-11 Z" fill="#3fb950" opacity="0.9"/>
+        <path d="M2,11 C7,11 7,7 7,4 H-1 V2 H8 C11,2 11,-3 11,-5 C11,-8 9,-10 6,-10 H3 V-6 C3,-3 1,-1 -2,-1 H-7 C-9,-1 -10,1 -10,3 V7 C-10,10 -6,11 2,11 Z" fill="#d4af37" opacity="0.9"/>
+        <circle cx="-4" cy="-7" r="1.2" fill="#0d0f12"/>
+        <circle cx="4" cy="7" r="1.2" fill="#0d0f12"/>
+      </g>
+      <text x="52" y="31" fill="#f3f4f6" font-size="11.5" font-weight="700" class="font-sans">Python</text>
+      <text x="52" y="45" fill="#3fb950" font-size="9" font-weight="600" class="font-mono">AI · AUTO</text>
+    </g>
+  </g>
+
+  <!-- 3. JAVA (430, 112) -->
+  <g transform="translate(375, 76)">
+    <g class="f3">
+      <rect x="0" y="0" width="112" height="68" rx="10" fill="#141820" stroke="#c94a4a" stroke-width="1.2"/>
+      <!-- Java Cup Icon -->
+      <g transform="translate(30, 35)">
+        <path d="M-7,-2 H6 V4 C6,8 3,10 -0.5,10 C-4,10 -7,8 -7,4 Z" fill="none" stroke="#e5e7eb" stroke-width="1.5"/>
+        <path d="M6,0 H8.5 C10,0 10,4 8.5,4 H6" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+        <line x1="-8" y1="12" x2="7" y2="12" stroke="#c94a4a" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M-3,-5 C-4,-7 -1,-8 -2,-11 M2,-5 C1,-7 4,-8 3,-11" fill="none" stroke="#d4af37" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+      <text x="52" y="31" fill="#f3f4f6" font-size="11.5" font-weight="700" class="font-sans">Java</text>
+      <text x="52" y="45" fill="#c94a4a" font-size="9" font-weight="600" class="font-mono">OOP · JVM</text>
+    </g>
+  </g>
+
+  <!-- 4. JAVASCRIPT (585, 96) -->
+  <g transform="translate(530, 62)">
+    <g class="f4">
+      <rect x="0" y="0" width="112" height="68" rx="10" fill="#141820" stroke="#e2be58" stroke-width="1.2"/>
+      <rect x="17" y="21" width="26" height="26" rx="5" fill="#d4af37"/>
+      <text x="30" y="40" text-anchor="middle" fill="#0d0f12" font-size="12.5" font-weight="800" class="font-mono">JS</text>
+      <text x="52" y="31" fill="#f3f4f6" font-size="11.5" font-weight="700" class="font-sans">JavaScript</text>
+      <text x="52" y="45" fill="#e2be58" font-size="9" font-weight="600" class="font-mono">ES6 · TS</text>
+    </g>
+  </g>
+
+  <!-- 5. AI ENGINEERING (740, 108) -->
+  <g transform="translate(684, 72)">
+    <g class="f5">
+      <rect x="0" y="0" width="112" height="68" rx="10" fill="#141820" stroke="#3fb950" stroke-width="1.2"/>
+      <!-- Neural Mesh Icon -->
+      <g transform="translate(30, 34)">
+        <circle cx="-8" cy="-6" r="2.3" fill="#d4af37"/>
+        <circle cx="-8" cy="6" r="2.3" fill="#d4af37"/>
+        <circle cx="0" cy="0" r="3" fill="#3fb950"/>
+        <circle cx="9" cy="-5" r="2.3" fill="#e5e7eb"/>
+        <circle cx="9" cy="5" r="2.3" fill="#e5e7eb"/>
+        <line x1="-8" y1="-6" x2="0" y2="0" stroke="#8b949e" stroke-width="1"/>
+        <line x1="-8" y1="6" x2="0" y2="0" stroke="#8b949e" stroke-width="1"/>
+        <line x1="0" y1="0" x2="9" y2="-5" stroke="#3fb950" stroke-width="1"/>
+        <line x1="0" y1="0" x2="9" y2="5" stroke="#3fb950" stroke-width="1"/>
+      </g>
+      <text x="52" y="31" fill="#f3f4f6" font-size="11.5" font-weight="700" class="font-sans">AI Eng</text>
+      <text x="52" y="45" fill="#3fb950" font-size="9" font-weight="600" class="font-mono">ML · AGENTS</text>
+    </g>
+  </g>
+
+  <!-- ROW 2: 4 Floating Tech Nodes (Staggered) -->
+  <!-- 6. HTML5 (195, 198) -->
+  <g transform="translate(138, 166)">
+    <g class="f6">
+      <rect x="0" y="0" width="118" height="64" rx="10" fill="#141820" stroke="#d97757" stroke-width="1.2"/>
+      <!-- HTML5 Shield -->
+      <path d="M21,19 H39 L37,40 L30,43 L23,40 Z" fill="none" stroke="#d97757" stroke-width="1.5" stroke-linejoin="round"/>
+      <text x="30" y="35" text-anchor="middle" fill="#d97757" font-size="9.5" font-weight="800" class="font-mono">5</text>
+      <text x="50" y="29" fill="#f3f4f6" font-size="11.5" font-weight="700" class="font-sans">HTML5</text>
+      <text x="50" y="43" fill="#d97757" font-size="9" font-weight="600" class="font-mono">SEMANTIC</text>
+    </g>
+  </g>
+
+  <!-- 7. CSS3 (355, 194) -->
+  <g transform="translate(298, 162)">
+    <g class="f7">
+      <rect x="0" y="0" width="118" height="64" rx="10" fill="#141820" stroke="#9ca3af" stroke-width="1.2"/>
+      <!-- CSS3 Shield -->
+      <path d="M21,19 H39 L37,40 L30,43 L23,40 Z" fill="none" stroke="#c9d1d9" stroke-width="1.5" stroke-linejoin="round"/>
+      <text x="30" y="35" text-anchor="middle" fill="#c9d1d9" font-size="9.5" font-weight="800" class="font-mono">3</text>
+      <text x="50" y="29" fill="#f3f4f6" font-size="11.5" font-weight="700" class="font-sans">CSS3</text>
+      <text x="50" y="43" fill="#9ca3af" font-size="9" font-weight="600" class="font-mono">UI · LAYOUT</text>
+    </g>
+  </g>
+
+  <!-- 8. C / SYSTEMS (510, 198) -->
+  <g transform="translate(454, 166)">
+    <g class="f8">
+      <rect x="0" y="0" width="118" height="64" rx="10" fill="#141820" stroke="#8b949e" stroke-width="1.2"/>
+      <polygon points="30,18 41,24.5 41,37.5 30,44 19,37.5 19,24.5" fill="#1c212b" stroke="#c9d1d9" stroke-width="1.3"/>
+      <text x="30" y="35.5" text-anchor="middle" fill="#f3f4f6" font-size="12" font-weight="800" class="font-mono">C</text>
+      <text x="52" y="29" fill="#f3f4f6" font-size="11.5" font-weight="700" class="font-sans">C Lang</text>
+      <text x="52" y="43" fill="#8b949e" font-size="9" font-weight="600" class="font-mono">SYSTEMS</text>
+    </g>
+  </g>
+
+  <!-- 9. LINUX / GIT / INFRA (668, 194) -->
+  <g transform="translate(612, 162)">
+    <g class="f1">
+      <rect x="0" y="0" width="118" height="64" rx="10" fill="#141820" stroke="#d4af37" stroke-width="1.2"/>
+      <!-- Terminal >_ Icon -->
+      <rect x="17" y="20" width="26" height="22" rx="4" fill="#1b202b" stroke="#d4af37" stroke-width="1.2"/>
+      <text x="30" y="35" text-anchor="middle" fill="#3fb950" font-size="10.5" font-weight="800" class="font-mono">&gt;_</text>
+      <text x="52" y="29" fill="#f3f4f6" font-size="11.5" font-weight="700" class="font-sans">Infra</text>
+      <text x="52" y="43" fill="#d4af37" font-size="9" font-weight="600" class="font-mono">CLI · GIT</text>
+    </g>
+  </g>
+</svg>

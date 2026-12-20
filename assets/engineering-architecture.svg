@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 240" width="860" height="240" role="img" aria-label="Engineering Architecture Pillars: Network Core, AI Pipeline, Full-Stack Build">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0f12"/>
+      <stop offset="100%" stop-color="#12151b"/>
+    </linearGradient>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+      /* Equalizer / Ping Wave Bars */
+      @keyframes eq1 { 0%, 100% { height: 10px; y: 26px; } 50% { height: 28px; y: 8px; } }
+      @keyframes eq2 { 0%, 100% { height: 22px; y: 14px; } 50% { height: 8px; y: 28px; } }
+      @keyframes eq3 { 0%, 100% { height: 14px; y: 22px; } 50% { height: 30px; y: 6px; } }
+
+      .b1 { animation: eq1 1.6s ease-in-out infinite; }
+      .b2 { animation: eq2 1.9s ease-in-out infinite 0.2s; }
+      .b3 { animation: eq3 1.5s ease-in-out infinite 0.4s; }
+      .b4 { animation: eq1 1.8s ease-in-out infinite 0.6s; }
+      .b5 { animation: eq2 1.4s ease-in-out infinite 0.3s; }
+
+      /* Neural pulse */
+      @keyframes neuron {
+        0%, 100% { opacity: 0.35; r: 3.5; }
+        50% { opacity: 1; r: 5; }
+      }
+      .n1 { animation: neuron 2.0s ease-in-out infinite; }
+      .n2 { animation: neuron 2.0s ease-in-out infinite 0.65s; }
+      .n3 { animation: neuron 2.0s ease-in-out infinite 1.3s; }
+
+      /* Terminal cursor blink */
+      @keyframes termBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: termBlink 1.1s step-end infinite; }
+
+      /* Data flow line */
+      @keyframes flow { to { stroke-dashoffset: -28; } }
+      .pipe { stroke-dasharray: 4 5; animation: flow 2.4s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="238" rx="14" fill="url(#archBg)" stroke="#242933" stroke-width="1.2"/>
+
+  <text x="34" y="34" fill="#f3f4f6" font-size="13.5" font-weight="700" letter-spacing="1.4" class="font-mono">ENGINEERING ARCHITECTURE</text>
+  <text x="262" y="34" fill="#6b7280" font-size="11.5" class="font-mono">// LIVE SYSTEM PILLARS</text>
+  <line x1="34" y1="48" x2="826" y2="48" stroke="#1e232d" stroke-width="1"/>
+
+  <!-- Pillar 1: Network Core -->
+  <g transform="translate(34, 66)">
+    <rect x="0" y="0" width="250" height="148" rx="10" fill="#13171f" stroke="#242a35" stroke-width="1"/>
+    <rect x="0" y="0" width="250" height="3" rx="1.5" fill="#d4af37"/>
+    <text x="18" y="28" fill="#d4af37" font-size="10.5" font-weight="700" letter-spacing="1.2" class="font-mono">01 // NETWORK CORE</text>
+    <text x="18" y="48" fill="#f3f4f6" font-size="13.5" font-weight="700" class="font-sans">Topology &amp; Routing</text>
+
+    <!-- Animated Signal Bars -->
+    <g transform="translate(18, 62)">
+      <rect x="0" y="0" width="214" height="42" rx="6" fill="#0d1015" stroke="#1e2430" stroke-width="1"/>
+      <rect x="14" y="16" width="6" height="18" rx="2" fill="#d4af37" class="b1"/>
+      <rect x="26" y="14" width="6" height="22" rx="2" fill="#d4af37" class="b2"/>
+      <rect x="38" y="10" width="6" height="26" rx="2" fill="#3fb950" class="b3"/>
+      <rect x="50" y="16" width="6" height="18" rx="2" fill="#d4af37" class="b4"/>
+      <rect x="62" y="12" width="6" height="24" rx="2" fill="#3fb950" class="b5"/>
+      <text x="84" y="19" fill="#c9d1d9" font-size="10" font-weight="600" class="font-mono">VLAN · OSPF · STP</text>
+      <text x="84" y="33" fill="#3fb950" font-size="9.5" class="font-mono">LINK UP · 0% LOSS</text>
+    </g>
+
+    <text x="18" y="128" fill="#8b949e" font-size="10" class="font-mono">Cisco IOS · Campus &amp; Hotel Net</text>
+  </g>
+
+  <!-- Pillar 2: AI Pipeline -->
+  <g transform="translate(305, 66)">
+    <rect x="0" y="0" width="250" height="148" rx="10" fill="#13171f" stroke="#242a35" stroke-width="1"/>
+    <rect x="0" y="0" width="250" height="3" rx="1.5" fill="#3fb950"/>
+    <text x="18" y="28" fill="#3fb950" font-size="10.5" font-weight="700" letter-spacing="1.2" class="font-mono">02 // AI PIPELINE</text>
+    <text x="18" y="48" fill="#f3f4f6" font-size="13.5" font-weight="700" class="font-sans">Intelligent Systems</text>
+
+    <!-- Animated Neural Pipeline -->
+    <g transform="translate(18, 62)">
+      <rect x="0" y="0" width="214" height="42" rx="6" fill="#0d1015" stroke="#1e2430" stroke-width="1"/>
+      <line x1="26" y1="21" x2="104" y2="21" stroke="#3fb950" stroke-width="1.3" class="pipe"/>
+      <circle cx="26" cy="21" r="4" fill="#d4af37" class="n1"/>
+      <circle cx="65" cy="21" r="4" fill="#3fb950" class="n2"/>
+      <circle cx="104" cy="21" r="4" fill="#e5e7eb" class="n3"/>
+      <text x="122" y="19" fill="#c9d1d9" font-size="10" font-weight="600" class="font-mono">INFER · AGENT</text>
+      <text x="122" y="33" fill="#d4af37" font-size="9.5" class="font-mono">PYTHON · ML</text>
+    </g>
+
+    <text x="18" y="128" fill="#8b949e" font-size="10" class="font-mono">Automation · Data · LLM Tooling</text>
+  </g>
+
+  <!-- Pillar 3: Full-Stack Build -->
+  <g transform="translate(576, 66)">
+    <rect x="0" y="0" width="250" height="148" rx="10" fill="#13171f" stroke="#242a35" stroke-width="1"/>
+    <rect x="0" y="0" width="250" height="3" rx="1.5" fill="#c9d1d9"/>
+    <text x="18" y="28" fill="#c9d1d9" font-size="10.5" font-weight="700" letter-spacing="1.2" class="font-mono">03 // FULL-STACK</text>
+    <text x="18" y="48" fill="#f3f4f6" font-size="13.5" font-weight="700" class="font-sans">Software &amp; Web</text>
+
+    <!-- Animated Terminal Box -->
+    <g transform="translate(18, 62)">
+      <rect x="0" y="0" width="214" height="42" rx="6" fill="#0d1015" stroke="#1e2430" stroke-width="1"/>
+      <text x="12" y="18" fill="#3fb950" font-size="9.5" font-weight="700" class="font-mono">$ build --stack all</text>
+      <text x="12" y="33" fill="#c9d1d9" font-size="9.5" class="font-mono">&gt; java · js · html · css</text>
+      <rect x="166" y="24" width="6" height="10" fill="#d4af37" class="cursor"/>
+    </g>
+
+    <text x="18" y="128" fill="#8b949e" font-size="10" class="font-mono">Java · JS/TS · HTML5 · CSS3 · C</text>
+  </g>
+</svg>

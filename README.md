@@ -18,7 +18,19 @@
 <br />
 
 <div align="center">
+  <img src="./assets/floating-tech-orbit.svg" width="100%" alt="Floating Tech Constellation — Network, Python, Java, JS, AI, HTML5, CSS3, C" />
+</div>
+
+<br />
+
+<div align="center">
   <img src="./assets/skills-matrix.svg" width="100%" alt="Capability Matrix — Network Engineering, AI Engineering, Python, Java, JS" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/engineering-architecture.svg" width="100%" alt="Engineering Architecture — Network Core, AI Pipeline, Full-Stack Build" />
 </div>
 
 <br />
@@ -29,7 +41,7 @@
 
 - **Network Engineering** — Designing segmented enterprise, campus, and hospitality topologies with Cisco IOS, VLANs, routing/switching, and Packet Tracer simulations.
 - **AI Engineering** — Building Python-driven intelligent workflows, automation pipelines, and applied machine learning tooling.
-- **Full-Stack & Systems** — Shipping clean backend and web applications across **Python**, **Java**, **JavaScript / TypeScript**, and **C**.
+- **Full-Stack & Systems** — Shipping clean backend and web applications across **Python**, **Java**, **JavaScript / TypeScript**, **HTML5 / CSS3**, and **C**.
 
 <br />
 
@@ -42,7 +54,17 @@
 | [**`Cisco-Pocket-Traser`**](https://github.com/DFRICK05/Cisco-Pocket-Traser) | Network Simulation | `Packet Tracer` | Routing, switching, and protocol simulation labs |
 | [**`busticket`**](https://github.com/DFRICK05/busticket) | Application | `TypeScript` | Full-stack bus ticket booking & reservation system |
 | [**`PRJECT-UAS-c`**](https://github.com/DFRICK05/PRJECT-UAS-c) | Systems | `C` | Employee data management system built in C |
-| [**`portfolio`**](https://github.com/DFRICK05/portfolio) | Web | `HTML` · `CSS` | Personal web portfolio & showcase |
+| [**`portfolio`**](https://github.com/DFRICK05/portfolio) | Web | `HTML5` · `CSS3` | Personal web portfolio & showcase |
+
+<br />
+
+### `03 // TACTICAL MINDSET`
+
+```text
+1. Qg8+!!   ──►  Sacrifice short-term material for initiative
+1... Rxg8   ──►  Force the opponent's structure into a single-file lock
+2. Nf7#     ──►  Deliver precision checkmate with minimal overhead
+```
 
 <br />
 
