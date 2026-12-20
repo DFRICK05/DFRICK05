@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" aria-label="Famsenberg - Network &amp; AI Engineering with Sac the Queen Chess Animation">
+  <defs>
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#181c23" stroke-width="0.75"/>
+    </pattern>
+
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="50%" stop-color="#f0d37a"/>
+      <stop offset="100%" stop-color="#b89028"/>
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0f12"/>
+      <stop offset="100%" stop-color="#12151b"/>
+    </linearGradient>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+      /* Status dot pulse */
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      .status-dot {
+        transform-origin: 50px 48px;
+        animation: pulseDot 2.4s ease-in-out infinite;
+      }
+
+      /* Network packet flow on left background */
+      @keyframes packetFlow1 {
+        0% { offset-distance: 0%; opacity: 0; }
+        15% { opacity: 0.9; }
+        85% { opacity: 0.9; }
+        100% { offset-distance: 100%; opacity: 0; }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -40; }
+      }
+      .net-link {
+        stroke-dasharray: 4 6;
+        animation: dashFlow 3.5s linear infinite;
+      }
+
+      /* Chess Animation: 8s loop - Philidor's Legacy (1. Qg8+!! Rxg8 2. Nf7#) */
+      @keyframes queenMove {
+        0%, 10% { transform: translate(0px, 0px); opacity: 1; }
+        22%, 37% { transform: translate(130px, -130px); opacity: 1; }
+        41%, 94% { transform: translate(130px, -130px); opacity: 0; }
+        98%, 100% { transform: translate(0px, 0px); opacity: 1; }
+      }
+      .anim-queen {
+        animation: queenMove 8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+
+      @keyframes rookMove {
+        0%, 34% { transform: translate(0px, 0px); opacity: 1; }
+        44%, 93% { transform: translate(26px, 0px); opacity: 1; }
+        97%, 100% { transform: translate(0px, 0px); opacity: 1; }
+      }
+      .anim-rook {
+        animation: rookMove 8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+
+      @keyframes knightMove {
+        0%, 54% { transform: translate(0px, 0px); opacity: 1; }
+        65%, 93% { transform: translate(-52px, -26px); opacity: 1; }
+        97%, 100% { transform: translate(0px, 0px); opacity: 1; }
+      }
+      .anim-knight {
+        animation: knightMove 8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+
+      /* Highlight g8 on Queen Sac */
+      @keyframes sacHighlight {
+        0%, 18% { opacity: 0; }
+        22%, 39% { opacity: 0.55; }
+        44%, 100% { opacity: 0; }
+      }
+      .sac-sq { animation: sacHighlight 8s ease-in-out infinite; }
+
+      /* Brilliancy !! badge */
+      @keyframes sacBadge {
+        0%, 19% { opacity: 0; transform: scale(0.6); }
+        23%, 38% { opacity: 1; transform: scale(1); }
+        42%, 100% { opacity: 0; transform: scale(0.8); }
+      }
+      .sac-badge {
+        transform-origin: 769px 37px;
+        animation: sacBadge 8s ease-out infinite;
+      }
+
+      /* Checkmate h8 crimson pulse */
+      @keyframes mateHighlight {
+        0%, 63% { opacity: 0; }
+        67%, 92% { opacity: 0.72; }
+        97%, 100% { opacity: 0; }
+      }
+      .mate-sq { animation: mateHighlight 8s ease-in-out infinite; }
+
+      @keyframes mateBadge {
+        0%, 64% { opacity: 0; transform: scale(0.6); }
+        68%, 92% { opacity: 1; transform: scale(1); }
+        97%, 100% { opacity: 0; transform: scale(0.8); }
+      }
+      .mate-badge {
+        transform-origin: 795px 37px;
+        animation: mateBadge 8s ease-out infinite;
+      }
+
+      /* Notation captions */
+      @keyframes cap1 {
+        0%, 10% { opacity: 1; }
+        14%, 100% { opacity: 0; }
+      }
+      @keyframes cap2 {
+        0%, 12% { opacity: 0; }
+        16%, 35% { opacity: 1; }
+        39%, 100% { opacity: 0; }
+      }
+      @keyframes cap3 {
+        0%, 37% { opacity: 0; }
+        41%, 56% { opacity: 1; }
+        60%, 100% { opacity: 0; }
+      }
+      @keyframes cap4 {
+        0%, 60% { opacity: 0; }
+        64%, 93% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .c1 { animation: cap1 8s linear infinite; }
+      .c2 { animation: cap2 8s linear infinite; }
+      .c3 { animation: cap3 8s linear infinite; }
+      .c4 { animation: cap4 8s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Base Matte Obsidian Card -->
+  <rect x="1" y="1" width="858" height="298" rx="14" fill="url(#cardBg)" stroke="#242933" stroke-width="1.2"/>
+  <rect x="2" y="2" width="856" height="296" rx="13" fill="url(#gridPattern)" opacity="0.55"/>
+
+  <!-- Subtle Matte Network Mesh (Left/Center Background) -->
+  <g opacity="0.32">
+    <line x1="65" y1="225" x2="175" y2="195" stroke="#d4af37" stroke-width="1" class="net-link"/>
+    <line x1="175" y1="195" x2="295" y2="235" stroke="#3fb950" stroke-width="1" class="net-link"/>
+    <line x1="295" y1="235" x2="430" y2="188" stroke="#d4af37" stroke-width="1" class="net-link"/>
+    <line x1="430" y1="188" x2="520" y2="230" stroke="#8b949e" stroke-width="1" class="net-link"/>
+    <circle cx="65" cy="225" r="2.5" fill="#d4af37"/>
+    <circle cx="175" cy="195" r="2.5" fill="#3fb950"/>
+    <circle cx="295" cy="235" r="2.5" fill="#d4af37"/>
+    <circle cx="430" cy="188" r="2.5" fill="#3fb950"/>
+    <circle cx="520" cy="230" r="2.5" fill="#8b949e"/>
+  </g>
+
+  <!-- Top Gold Hairline Accent -->
+  <rect x="38" y="1" width="120" height="2" fill="url(#goldAccent)"/>
+
+  <!-- Left Content: Identity & Engineering Focus -->
+  <g>
+    <!-- Status Pill -->
+    <rect x="38" y="34" width="268" height="26" rx="13" fill="#151921" stroke="#282e39" stroke-width="1"/>
+    <circle cx="52" cy="47" r="4" fill="#3fb950" class="status-dot"/>
+    <text x="64" y="51" fill="#c9d1d9" font-size="10.5" font-weight="600" letter-spacing="1.2" class="font-mono">NETWORK &amp; AI ENGINEERING</text>
+
+    <!-- Main Name -->
+    <text x="38" y="108" fill="#f3f4f6" font-size="44" font-weight="800" letter-spacing="2.5" class="font-sans">FAMSENBERG</text>
+
+    <!-- Sub-identity -->
+    <text x="40" y="132" fill="#d4af37" font-size="12.5" font-weight="600" letter-spacing="1.6" class="font-mono">DFRICK05 // MUHAMAD DHAFFA ARDISA PRATAMA</text>
+
+    <!-- Editorial Tagline -->
+    <text x="40" y="164" fill="#9ca3af" font-size="13.5" font-weight="400" class="font-sans">Designing resilient network topologies, intelligent AI workflows,</text>
+    <text x="40" y="183" fill="#9ca3af" font-size="13.5" font-weight="400" class="font-sans">and clean full-stack systems. Sacrificing complexity for clarity.</text>
+
+    <!-- Matte Tag Pills -->
+    <g transform="translate(38, 232)">
+      <rect x="0" y="0" width="128" height="28" rx="6" fill="#151921" stroke="#2b313c" stroke-width="1"/>
+      <circle cx="14" cy="14" r="3" fill="#d4af37"/>
+      <text x="24" y="18" fill="#e5e7eb" font-size="11" font-weight="600" class="font-mono">NetEng · Cisco</text>
+
+      <rect x="138" y="0" width="118" height="28" rx="6" fill="#151921" stroke="#2b313c" stroke-width="1"/>
+      <circle cx="152" cy="14" r="3" fill="#3fb950"/>
+      <text x="162" y="18" fill="#e5e7eb" font-size="11" font-weight="600" class="font-mono">AI Engineering</text>
+
+      <rect x="266" y="0" width="136" height="28" rx="6" fill="#151921" stroke="#2b313c" stroke-width="1"/>
+      <circle cx="280" cy="14" r="3" fill="#8b949e"/>
+      <text x="290" y="18" fill="#e5e7eb" font-size="11" font-weight="600" class="font-mono">Python · Java · JS</text>
+    </g>
+  </g>
+
+  <!-- Vertical Hairline Divider -->
+  <line x1="556" y1="28" x2="556" y2="272" stroke="#222731" stroke-width="1"/>
+
+  <!-- Right Panel: Animated Chess Board ("SAC THE QUEEN") -->
+  <g>
+    <!-- Header label above board -->
+    <text x="590" y="23" fill="#8b949e" font-size="10" font-weight="600" letter-spacing="1.4" class="font-mono">TACTIC // PHILIDOR'S LEGACY</text>
+
+    <!-- Board Outer Frame -->
+    <rect x="586" y="30" width="216" height="216" rx="6" fill="#161a22" stroke="#2d333f" stroke-width="1.2"/>
+
+    <!-- 8x8 Chessboard Squares (26x26 each, origin 590, 34) -->
+    <!-- Dark: #1e232d | Light: #333a47 (Matte Slate Charcoal) -->
+    <g id="chessboard">
+      <!-- Row 0 (Rank 8) -->
+      <rect x="590" y="34" width="26" height="26" fill="#333a47"/><rect x="616" y="34" width="26" height="26" fill="#1e232d"/>
+      <rect x="642" y="34" width="26" height="26" fill="#333a47"/><rect x="668" y="34" width="26" height="26" fill="#1e232d"/>
+      <rect x="694" y="34" width="26" height="26" fill="#333a47"/><rect x="720" y="34" width="26" height="26" fill="#1e232d"/>
+      <rect x="746" y="34" width="26" height="26" fill="#333a47"/><rect x="772" y="34" width="26" height="26" fill="#1e232d"/>
+      <!-- Row 1 (Rank 7) -->
+      <rect x="590" y="60" width="26" height="26" fill="#1e232d"/><rect x="616" y="60" width="26" height="26" fill="#333a47"/>
+      <rect x="642" y="60" width="26" height="26" fill="#1e232d"/><rect x="668" y="60" width="26" height="26" fill="#333a47"/>
+      <rect x="694" y="60" width="26" height="26" fill="#1e232d"/><rect x="720" y="60" width="26" height="26" fill="#333a47"/>
+      <rect x="746" y="60" width="26" height="26" fill="#1e232d"/><rect x="772" y="60" width="26" height="26" fill="#333a47"/>
+      <!-- Row 2 (Rank 6) -->
+      <rect x="590" y="86" width="26" height="26" fill="#333a47"/><rect x="616" y="86" width="26" height="26" fill="#1e232d"/>
+      <rect x="642" y="86" width="26" height="26" fill="#333a47"/><rect x="668" y="86" width="26" height="26" fill="#1e232d"/>
+      <rect x="694" y="86" width="26" height="26" fill="#333a47"/><rect x="720" y="86" width="26" height="26" fill="#1e232d"/>
+      <rect x="746" y="86" width="26" height="26" fill="#333a47"/><rect x="772" y="86" width="26" height="26" fill="#1e232d"/>
+      <!-- Row 3 (Rank 5) -->
+      <rect x="590" y="112" width="26" height="26" fill="#1e232d"/><rect x="616" y="112" width="26" height="26" fill="#333a47"/>
+      <rect x="642" y="112" width="26" height="26" fill="#1e232d"/><rect x="668" y="112" width="26" height="26" fill="#333a47"/>
+      <rect x="694" y="112" width="26" height="26" fill="#1e232d"/><rect x="720" y="112" width="26" height="26" fill="#333a47"/>
+      <rect x="746" y="112" width="26" height="26" fill="#1e232d"/><rect x="772" y="112" width="26" height="26" fill="#333a47"/>
+      <!-- Row 4 (Rank 4) -->
+      <rect x="590" y="138" width="26" height="26" fill="#333a47"/><rect x="616" y="138" width="26" height="26" fill="#1e232d"/>
+      <rect x="642" y="138" width="26" height="26" fill="#333a47"/><rect x="668" y="138" width="26" height="26" fill="#1e232d"/>
+      <rect x="694" y="138" width="26" height="26" fill="#333a47"/><rect x="720" y="138" width="26" height="26" fill="#1e232d"/>
+      <rect x="746" y="138" width="26" height="26" fill="#333a47"/><rect x="772" y="138" width="26" height="26" fill="#1e232d"/>
+      <!-- Row 5 (Rank 3) -->
+      <rect x="590" y="164" width="26" height="26" fill="#1e232d"/><rect x="616" y="164" width="26" height="26" fill="#333a47"/>
+      <rect x="642" y="164" width="26" height="26" fill="#1e232d"/><rect x="668" y="164" width="26" height="26" fill="#333a47"/>
+      <rect x="694" y="164" width="26" height="26" fill="#1e232d"/><rect x="720" y="164" width="26" height="26" fill="#333a47"/>
+      <rect x="746" y="164" width="26" height="26" fill="#1e232d"/><rect x="772" y="164" width="26" height="26" fill="#333a47"/>
+      <!-- Row 6 (Rank 2) -->
+      <rect x="590" y="190" width="26" height="26" fill="#333a47"/><rect x="616" y="190" width="26" height="26" fill="#1e232d"/>
+      <rect x="642" y="190" width="26" height="26" fill="#333a47"/><rect x="668" y="190" width="26" height="26" fill="#1e232d"/>
+      <rect x="694" y="190" width="26" height="26" fill="#333a47"/><rect x="720" y="190" width="26" height="26" fill="#1e232d"/>
+      <rect x="746" y="190" width="26" height="26" fill="#333a47"/><rect x="772" y="190" width="26" height="26" fill="#1e232d"/>
+      <!-- Row 7 (Rank 1) -->
+      <rect x="590" y="216" width="26" height="26" fill="#1e232d"/><rect x="616" y="216" width="26" height="26" fill="#333a47"/>
+      <rect x="642" y="216" width="26" height="26" fill="#1e232d"/><rect x="668" y="216" width="26" height="26" fill="#333a47"/>
+      <rect x="694" y="216" width="26" height="26" fill="#1e232d"/><rect x="720" y="216" width="26" height="26" fill="#333a47"/>
+      <rect x="746" y="216" width="26" height="26" fill="#1e232d"/><rect x="772" y="216" width="26" height="26" fill="#333a47"/>
+    </g>
+
+    <!-- Square Highlights (g8 Sac & h8 Checkmate) -->
+    <rect x="746" y="34" width="26" height="26" fill="#d4af37" class="sac-sq"/>
+    <rect x="772" y="34" width="26" height="26" fill="#c94a4a" class="mate-sq"/>
+
+    <!-- Static Pieces -->
+    <!-- Black King on h8 (785, 47) -->
+    <g transform="translate(785, 47)">
+      <path d="M-1,-9 H1 V-6 H3 V-4 H1 V-2 C4,-2 6,0 5,4 L4,7 H-4 L-5,4 C-6,0 -4,-2 -1,-2 V-4 H-3 V-6 H-1 Z M-5,8 H5 V9.5 H-5 Z" fill="#0b0d10" stroke="#9ca3af" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Black Pawn on g7 (759, 73) -->
+    <g transform="translate(759, 73)">
+      <circle cx="0" cy="-4.5" r="3" fill="#0b0d10" stroke="#9ca3af" stroke-width="1"/>
+      <path d="M-3,0 C-3,-1.5 3,-1.5 3,0 L4.5,7 H-4.5 Z M-5,7.5 H5 V9 H-5 Z" fill="#0b0d10" stroke="#9ca3af" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Black Pawn on h7 (785, 73) -->
+    <g transform="translate(785, 73)">
+      <circle cx="0" cy="-4.5" r="3" fill="#0b0d10" stroke="#9ca3af" stroke-width="1"/>
+      <path d="M-3,0 C-3,-1.5 3,-1.5 3,0 L4.5,7 H-4.5 Z M-5,7.5 H5 V9 H-5 Z" fill="#0b0d10" stroke="#9ca3af" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+
+    <!-- White King on g1 (759, 229) for realism -->
+    <g transform="translate(759, 229)">
+      <path d="M-1,-9 H1 V-6 H3 V-4 H1 V-2 C4,-2 6,0 5,4 L4,7 H-4 L-5,4 C-6,0 -4,-2 -1,-2 V-4 H-3 V-6 H-1 Z M-5,8 H5 V9.5 H-5 Z" fill="#f3f4f6" stroke="#111827" stroke-width="0.9" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Animated Pieces -->
+    <!-- White Queen on b3 (629, 177) -> Sacrifices on g8 -->
+    <g transform="translate(629, 177)">
+      <g class="anim-queen">
+        <circle cx="-6" cy="-5" r="1.4" fill="#f3f4f6" stroke="#111827" stroke-width="0.7"/>
+        <circle cx="-2" cy="-7" r="1.4" fill="#f3f4f6" stroke="#111827" stroke-width="0.7"/>
+        <circle cx="2" cy="-7" r="1.4" fill="#f3f4f6" stroke="#111827" stroke-width="0.7"/>
+        <circle cx="6" cy="-5" r="1.4" fill="#f3f4f6" stroke="#111827" stroke-width="0.7"/>
+        <path d="M-6,-3.5 L-3.5,2 L-2,-5.5 L0,1.5 L2,-5.5 L3.5,2 L6,-3.5 L4.5,6.5 H-4.5 Z M-5.5,7 H5.5 V9 H-5.5 Z" fill="#f3f4f6" stroke="#111827" stroke-width="0.9" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <!-- Black Rook on f8 (733, 47) -> Captures Queen on g8 -->
+    <g transform="translate(733, 47)">
+      <g class="anim-rook">
+        <path d="M-5,-7 H-3 V-5 H-1 V-7 H1 V-5 H3 V-7 H5 V-3 L3.5,-1.5 V5.5 L5,7 H-5 L-3.5,5.5 V-1.5 L-5,-3 Z M-5.5,7.5 H5.5 V9 H-5.5 Z" fill="#0b0d10" stroke="#9ca3af" stroke-width="1" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <!-- White Knight on h6 (785, 99) -> Leaps to f7# -->
+    <g transform="translate(785, 99)">
+      <g class="anim-knight">
+        <path d="M-4,7 L-3,1 C-5,0 -5,-3 -3,-5 L-1,-8 L1,-6 C4,-5 5,-2 4,2 L3,7 Z M-5,7.5 H5 V9 H-5 Z" fill="#f3f4f6" stroke="#111827" stroke-width="0.9" stroke-linejoin="round"/>
+        <circle cx="-1" cy="-4.5" r="0.9" fill="#111827"/>
+      </g>
+    </g>
+
+    <!-- Brilliancy !! Badge on g8 -->
+    <g class="sac-badge">
+      <circle cx="769" cy="37" r="7.5" fill="#d4af37" stroke="#0d0f12" stroke-width="1"/>
+      <text x="769" y="40.5" text-anchor="middle" fill="#0d0f12" font-size="8.5" font-weight="800" class="font-mono">!!</text>
+    </g>
+
+    <!-- Checkmate # Badge on h8 -->
+    <g class="mate-badge">
+      <circle cx="795" cy="37" r="7.5" fill="#c94a4a" stroke="#0d0f12" stroke-width="1"/>
+      <text x="795" y="40.5" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="800" class="font-mono">#</text>
+    </g>
+
+    <!-- Move Notation Pill Below Board -->
+    <rect x="586" y="253" width="216" height="24" rx="5" fill="#151921" stroke="#282e39" stroke-width="1"/>
+    <text x="694" y="269" text-anchor="middle" fill="#9ca3af" font-size="10.5" font-weight="600" class="font-mono c1">WHITE TO MOVE · SAC THE QUEEN</text>
+    <text x="694" y="269" text-anchor="middle" fill="#d4af37" font-size="10.5" font-weight="700" class="font-mono c2">1. Qg8+!!  SAC THE QUEEN</text>
+    <text x="694" y="269" text-anchor="middle" fill="#e5e7eb" font-size="10.5" font-weight="600" class="font-mono c3">1... Rxg8  (QUEEN CAPTURED)</text>
+    <text x="694" y="269" text-anchor="middle" fill="#3fb950" font-size="10.5" font-weight="700" class="font-mono c4">2. Nf7#  CHECKMATE (1-0)</text>
+  </g>
+</svg>

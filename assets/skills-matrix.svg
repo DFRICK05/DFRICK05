@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" aria-label="Famsenberg Engineering &amp; Language Skill Matrix">
+  <defs>
+    <linearGradient id="bgMatte" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0f12"/>
+      <stop offset="100%" stop-color="#12151b"/>
+    </linearGradient>
+
+    <linearGradient id="barGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b89028"/>
+      <stop offset="100%" stop-color="#e2be58"/>
+    </linearGradient>
+
+    <linearGradient id="barEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ea043"/>
+      <stop offset="100%" stop-color="#4ac26b"/>
+    </linearGradient>
+
+    <linearGradient id="barPlatinum" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6e7681"/>
+      <stop offset="100%" stop-color="#c9d1d9"/>
+    </linearGradient>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+      @keyframes growBar {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+
+      @keyframes subtleBreathe {
+        0%, 100% { opacity: 0.92; }
+        50% { opacity: 1; }
+      }
+
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.25; }
+      }
+
+      .bar-fill {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: growBar 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards, subtleBreathe 4s ease-in-out infinite 1.5s;
+      }
+
+      .d1 { animation-delay: 0.10s, 1.5s; }
+      .d2 { animation-delay: 0.22s, 1.6s; }
+      .d3 { animation-delay: 0.34s, 1.7s; }
+      .d4 { animation-delay: 0.46s, 1.8s; }
+      .d5 { animation-delay: 0.15s, 1.5s; }
+      .d6 { animation-delay: 0.27s, 1.6s; }
+      .d7 { animation-delay: 0.39s, 1.7s; }
+      .d8 { animation-delay: 0.51s, 1.8s; }
+
+      .live-dot { animation: blinkCursor 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="858" height="328" rx="14" fill="url(#bgMatte)" stroke="#242933" stroke-width="1.2"/>
+
+  <!-- Header Bar -->
+  <text x="34" y="38" fill="#f3f4f6" font-size="14" font-weight="700" letter-spacing="1.4" class="font-mono">CAPABILITY MATRIX</text>
+  <text x="208" y="38" fill="#6b7280" font-size="12" class="font-mono">// CORE DOMAINS &amp; STACK</text>
+
+  <g transform="translate(696, 23)">
+    <rect x="0" y="0" width="130" height="22" rx="11" fill="#151921" stroke="#282e39" stroke-width="1"/>
+    <circle cx="14" cy="11" r="3" fill="#d4af37" class="live-dot"/>
+    <text x="25" y="14.5" fill="#9ca3af" font-size="9.5" font-weight="600" letter-spacing="0.8" class="font-mono">SYS.TELEMETRY</text>
+  </g>
+
+  <line x1="34" y1="54" x2="826" y2="54" stroke="#1e232d" stroke-width="1"/>
+
+  <!-- Left Panel: Engineering Domains (Network & AI) -->
+  <rect x="34" y="72" width="382" height="228" rx="10" fill="#12151b" stroke="#222731" stroke-width="1"/>
+  <text x="54" y="98" fill="#d4af37" font-size="11" font-weight="700" letter-spacing="1.3" class="font-mono">01 // ENGINEERING DOMAINS</text>
+
+  <!-- Skill 1: Network Engineering -->
+  <g transform="translate(54, 122)">
+    <text x="0" y="0" fill="#e5e7eb" font-size="13" font-weight="600" class="font-sans">Network Engineering</text>
+    <text x="342" y="0" text-anchor="end" fill="#d4af37" font-size="12" font-weight="700" class="font-mono">92%</text>
+    <rect x="0" y="10" width="342" height="7" rx="3.5" fill="#1c212b"/>
+    <rect x="0" y="10" width="315" height="7" rx="3.5" fill="url(#barGold)" class="bar-fill d1"/>
+    <text x="0" y="30" fill="#8b949e" font-size="10" class="font-mono">Cisco Packet Tracer · VLAN · OSPF · Campus &amp; Hotel Net</text>
+  </g>
+
+  <!-- Skill 2: AI Engineering -->
+  <g transform="translate(54, 174)">
+    <text x="0" y="0" fill="#e5e7eb" font-size="13" font-weight="600" class="font-sans">AI Engineering</text>
+    <text x="342" y="0" text-anchor="end" fill="#3fb950" font-size="12" font-weight="700" class="font-mono">86%</text>
+    <rect x="0" y="10" width="342" height="7" rx="3.5" fill="#1c212b"/>
+    <rect x="0" y="10" width="294" height="7" rx="3.5" fill="url(#barEmerald)" class="bar-fill d2"/>
+    <text x="0" y="30" fill="#8b949e" font-size="10" class="font-mono">ML Pipelines · LLM Workflows · Intelligent Automation</text>
+  </g>
+
+  <!-- Skill 3: Systems & Network Security -->
+  <g transform="translate(54, 226)">
+    <text x="0" y="0" fill="#e5e7eb" font-size="13" font-weight="600" class="font-sans">Network Simulation &amp; Infra</text>
+    <text x="342" y="0" text-anchor="end" fill="#c9d1d9" font-size="12" font-weight="700" class="font-mono">88%</text>
+    <rect x="0" y="10" width="342" height="7" rx="3.5" fill="#1c212b"/>
+    <rect x="0" y="10" width="301" height="7" rx="3.5" fill="url(#barPlatinum)" class="bar-fill d3"/>
+    <text x="0" y="30" fill="#8b949e" font-size="10" class="font-mono">Topology Design · Subnetting · Routing &amp; Switching</text>
+  </g>
+
+  <!-- Footer note inside left panel -->
+  <text x="54" y="284" fill="#6b7280" font-size="10" class="font-mono">FOCUS: HIGH-AVAILABILITY TOPOLOGIES &amp; APPLIED AI</text>
+
+  <!-- Right Panel: Programming Languages -->
+  <rect x="444" y="72" width="382" height="228" rx="10" fill="#12151b" stroke="#222731" stroke-width="1"/>
+  <text x="464" y="98" fill="#3fb950" font-size="11" font-weight="700" letter-spacing="1.3" class="font-mono">02 // LANGUAGES &amp; RUNTIME</text>
+
+  <!-- Lang 1: Python -->
+  <g transform="translate(464, 122)">
+    <text x="0" y="0" fill="#e5e7eb" font-size="13" font-weight="600" class="font-sans">Python</text>
+    <text x="342" y="0" text-anchor="end" fill="#3fb950" font-size="12" font-weight="700" class="font-mono">90%</text>
+    <rect x="0" y="10" width="342" height="6.5" rx="3.25" fill="#1c212b"/>
+    <rect x="0" y="10" width="308" height="6.5" rx="3.25" fill="url(#barEmerald)" class="bar-fill d5"/>
+  </g>
+
+  <!-- Lang 2: JavaScript / TypeScript -->
+  <g transform="translate(464, 162)">
+    <text x="0" y="0" fill="#e5e7eb" font-size="13" font-weight="600" class="font-sans">JavaScript / TypeScript</text>
+    <text x="342" y="0" text-anchor="end" fill="#d4af37" font-size="12" font-weight="700" class="font-mono">85%</text>
+    <rect x="0" y="10" width="342" height="6.5" rx="3.25" fill="#1c212b"/>
+    <rect x="0" y="10" width="291" height="6.5" rx="3.25" fill="url(#barGold)" class="bar-fill d6"/>
+  </g>
+
+  <!-- Lang 3: Java -->
+  <g transform="translate(464, 202)">
+    <text x="0" y="0" fill="#e5e7eb" font-size="13" font-weight="600" class="font-sans">Java</text>
+    <text x="342" y="0" text-anchor="end" fill="#c9d1d9" font-size="12" font-weight="700" class="font-mono">82%</text>
+    <rect x="0" y="10" width="342" height="6.5" rx="3.25" fill="#1c212b"/>
+    <rect x="0" y="10" width="280" height="6.5" rx="3.25" fill="url(#barPlatinum)" class="bar-fill d7"/>
+  </g>
+
+  <!-- Lang 4: C & Web (HTML/CSS) -->
+  <g transform="translate(464, 242)">
+    <text x="0" y="0" fill="#e5e7eb" font-size="13" font-weight="600" class="font-sans">C / Systems &amp; HTML/CSS</text>
+    <text x="342" y="0" text-anchor="end" fill="#9ca3af" font-size="12" font-weight="700" class="font-mono">80%</text>
+    <rect x="0" y="10" width="342" height="6.5" rx="3.25" fill="#1c212b"/>
+    <rect x="0" y="10" width="274" height="6.5" rx="3.25" fill="url(#barPlatinum)" class="bar-fill d8"/>
+  </g>
+
+  <!-- Footer note inside right panel -->
+  <text x="464" y="284" fill="#6b7280" font-size="10" class="font-mono">STACK: PYTHON · JAVA · JS/TS · C · CISCO IOS</text>
+</svg>

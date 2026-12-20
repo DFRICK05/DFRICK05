@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 116" width="860" height="116" role="img" aria-label="Network Topology Packet Flow Footer">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d0f12"/>
+      <stop offset="50%" stop-color="#12151b"/>
+      <stop offset="100%" stop-color="#0d0f12"/>
+    </linearGradient>
+
+    <style>
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+      @keyframes flowDash {
+        to { stroke-dashoffset: -36; }
+      }
+      .fiber-line {
+        stroke-dasharray: 5 7;
+        animation: flowDash 2.2s linear infinite;
+      }
+
+      @keyframes packetTravel {
+        0% { transform: translateX(0px); opacity: 0; }
+        10% { opacity: 1; }
+        90% { opacity: 1; }
+        100% { transform: translateX(576px); opacity: 0; }
+      }
+      .packet-gold {
+        animation: packetTravel 4.2s linear infinite;
+      }
+      .packet-green {
+        animation: packetTravel 4.2s linear infinite 2.1s;
+      }
+
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+      .node-ring {
+        animation: nodePulse 2.6s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="114" rx="12" fill="url(#footerBg)" stroke="#242933" stroke-width="1.2"/>
+
+  <!-- Fiber Backbone Line (x=142 to x=718 -> length 576) -->
+  <line x1="142" y1="46" x2="718" y2="46" stroke="#28303d" stroke-width="2"/>
+  <line x1="142" y1="46" x2="718" y2="46" stroke="#d4af37" stroke-width="1.4" opacity="0.65" class="fiber-line"/>
+
+  <!-- Animated Packets -->
+  <circle cx="142" cy="46" r="3.5" fill="#d4af37" class="packet-gold"/>
+  <circle cx="142" cy="46" r="3.5" fill="#3fb950" class="packet-green"/>
+
+  <!-- 5 Topology Nodes: 142, 286, 430, 574, 718 -->
+  <g transform="translate(142, 46)">
+    <circle r="13" fill="#141820" stroke="#d4af37" stroke-width="1.4" class="node-ring"/>
+    <circle r="4" fill="#d4af37"/>
+    <text x="0" y="29" text-anchor="middle" fill="#c9d1d9" font-size="9.5" font-weight="700" class="font-mono">EDGE-RTR</text>
+  </g>
+
+  <g transform="translate(286, 46)">
+    <circle r="13" fill="#141820" stroke="#3fb950" stroke-width="1.4" class="node-ring"/>
+    <circle r="4" fill="#3fb950"/>
+    <text x="0" y="29" text-anchor="middle" fill="#c9d1d9" font-size="9.5" font-weight="700" class="font-mono">CORE-SW</text>
+  </g>
+
+  <g transform="translate(430, 46)">
+    <circle r="14" fill="#141820" stroke="#d4af37" stroke-width="1.6" class="node-ring"/>
+    <circle r="4.5" fill="#d4af37"/>
+    <text x="0" y="29" text-anchor="middle" fill="#f3f4f6" font-size="9.5" font-weight="700" class="font-mono">AI-ENGINE</text>
+  </g>
+
+  <g transform="translate(574, 46)">
+    <circle r="13" fill="#141820" stroke="#3fb950" stroke-width="1.4" class="node-ring"/>
+    <circle r="4" fill="#3fb950"/>
+    <text x="0" y="29" text-anchor="middle" fill="#c9d1d9" font-size="9.5" font-weight="700" class="font-mono">NET-SIM</text>
+  </g>
+
+  <g transform="translate(718, 46)">
+    <circle r="13" fill="#141820" stroke="#d4af37" stroke-width="1.4" class="node-ring"/>
+    <circle r="4" fill="#d4af37"/>
+    <text x="0" y="29" text-anchor="middle" fill="#c9d1d9" font-size="9.5" font-weight="700" class="font-mono">FAMSENBERG</text>
+  </g>
+
+  <!-- Subtle Bottom Signature -->
+  <text x="430" y="100" text-anchor="middle" fill="#6b7280" font-size="9.5" letter-spacing="1.5" class="font-mono">DFRICK05 // PRECISION NETWORKING &amp; INTELLIGENT SYSTEMS</text>
+</svg>
